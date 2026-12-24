@@ -20,7 +20,7 @@ const WORKS = [
     desc: "ボートサーフィン大会の記録。岸と船の上の両方から撮影しました。",
     insta: "https://www.instagram.com/raymay.film/reel/De9NEuFPdVb/" },
   { layout: "tall", id: "maedori", name: "前撮りの裏側", role: "撮影・編集", tool: "Premiere Pro", len: "1分19秒", date: "2026.9.7 撮影", silent: true,
-    desc: "遊園地と草原での前撮りに密着。ふたりの笑顔と、撮影する人たちの動きも一緒に残しました。",
+    desc: "遊園地と草原での前撮りに密着。二人の笑顔と、撮影する人たちの動きも一緒に残しました。",
     insta: "https://www.instagram.com/raymay.film/reel/DgKfU9Tvulh/" },
   { layout: "tall", id: "vlog", name: "撮影1日密着 in 琵琶湖", role: "撮影・編集", tool: "Premiere Pro", len: "1分8秒", date: "2026.10.25 撮影", silent: true,
     desc: "朝5時の準備から表彰式まで。時刻のテロップで、撮影の1日を追いかけます。",
@@ -32,7 +32,7 @@ const WORKS = [
     desc: "ジムの「あるある」を短いコメディに。冒頭のテロップで状況を伝え、会話のテンポで見せます。",
     insta: "https://www.instagram.com/reel/Deq5PvXSfZZ/" },
   { layout: "tall", id: "sanga", notice: "非公式", noticeText: "クラブやリーグとは関係のない、個人の自主制作です。", name: "京都サンガF.C. プレミアリーグ風​ゴール演出", role: "自主制作", made: "After Effectsで制作したモーショングラフィックス", len: "6秒", silent: true, date: "2026.5.2 公開", stat: "約3万回再生",
-    desc: "スコア表示から「GOAL」の演出、得点後の表示まで。中継画面の動きをつくりました。",
+    desc: "スコア表示から「GOAL」の演出、得点後の表示まで。中継画面の動きを作りました。",
     tiktok: "https://www.tiktok.com/@06rem90/video/7634968763871448340" },
   { layout: "tall", id: "stand", name: "ずまのおすすめ パソコンスタンド", role: "台本作成・撮影・編集", tool: "Premiere Pro", len: "33秒", silent: true, date: "2026.11.29 公開", stat: "3万回以上再生",
     desc: "「会議続きで首バキバキの人」と、冒頭で悩みに呼びかける構成。良さを5つに分けて伝えます。",
@@ -45,6 +45,6 @@ const MADE = [
   { name: "商品紹介", n: 31, desc: "TikTok Shop向け。同じ商品で切り口を変えた複数パターンも作ります。" },
   { name: "企業・店舗・イベント", n: 19, desc: "CM、店舗PR、学校紹介、企業の新卒研修、講演や大会の記録。" },
   { name: "ウェディング", n: 10, desc: "エンドロール、オープニング、前撮りの裏側。" },
-  { name: "YouTube", n: 7, desc: "お店めぐりや企画ものの長尺編集。" },
+  { name: "YouTube", n: 7, desc: "お店巡りや企画ものの長尺編集。" },
 ];
 // ===== ここまで =====
